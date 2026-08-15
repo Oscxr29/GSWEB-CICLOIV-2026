@@ -1,0 +1,23 @@
+{
+  "name": "sweb-root",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix Clase2 run build",
+    "start": "npm --prefix Clase2 start"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.2.0",
+    "typescript": "^7.0.2"
+  },
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^5.2.1",
+    "undici-types": "^8.3.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

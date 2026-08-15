@@ -1,0 +1,13 @@
+# Dependencias — se regeneran con "npm install", no hace falta versionarlas
+node_modules/
+
+# Logs y archivos temporales comunes
+*.log
+service.log
+
+# Variables de entorno / secretos (por si algún proyecto usa .env)
+.env
+
+# Basura del sistema operativo
+Thumbs.db
+.DS_Store
