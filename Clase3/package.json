@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "build": "tsc",
-    "start": "node src/servidor/js",
-    "dev": "tsc && node src/servidor/js",
+    "start": "node src/servidor.js",
+    "dev": "tsc && node src/servidor.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
