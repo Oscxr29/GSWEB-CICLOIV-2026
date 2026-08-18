@@ -1,8 +1,19 @@
-﻿import express, { type Request, type Response } from "express";
+﻿import express, { type Request, type Response, type NextFunction } from "express";
+import helmet from "helmet";
+import rateLimit from "express-rate-limit";
+
 const app = express();
 const PUERTO = 3000;
 
 app.use(express.json());
+app.use(helmet());
+
+const limitador = rateLimit({
+  windowMs: 60_000,
+  max: 10,
+  message: { error: "Demasiadas peticiones, intente mas tarde" },
+});
+app.use(limitador);
 
 app.get("/", (req: Request, res: Response) => {
   res.send("<h1 >Contenedor de libre distribucion activo " + "(Node.js + Express + TypeScript) </h1 >");
@@ -47,6 +58,14 @@ app.get("/factorial", (req: Request, res: Response) => {
   }
   res.json({ n, factorial: resultado });
 });
+
+app.use((err: Error, req: Request, res: Response, next: NextFunction) => {
+  console.error(err);
+  res.status(500).json({ error: "Ocurrio un error interno" });
+});
+
+
+
 
 app.listen(PUERTO, () => {
   console.log(`Escuchando en http://localhost:${PUERTO}`);

@@ -1,8 +1,9 @@
-# Clase 7-8 — Servicio Express/TypeScript desplegado con NSSM
+# Clase 7-9 — Servicio Express/TypeScript desplegado con NSSM
 
 **Curso:** Gestión de Servidores Web
 Contenedor Node.js + Express + TypeScript, desplegado como servicio de
-Windows con NSSM (Clase 7), y extendido con rutas dinámicas (Clase 8).
+Windows con NSSM (Clase 7), extendido con rutas dinámicas (Clase 8), y
+reforzado con medidas de seguridad (Clase 9).
 
 **Archivos requeridos para la entrega:**
 - [`servidor.ts`](./servidor.ts) — código fuente
@@ -14,8 +15,9 @@ Windows con NSSM (Clase 7), y extendido con rutas dinámicas (Clase 8).
 
 1. [Parte 1 — Despliegue del servicio con NSSM (Clase 7)](#parte-1--despliegue-del-servicio-con-nssm-clase-7)
 2. [Parte 2 — Rutas dinámicas y uso de NSSM en desarrollo (Clase 8)](#parte-2--rutas-dinámicas-y-uso-de-nssm-en-desarrollo-clase-8)
-3. [Notas técnicas e incidentes durante el proceso](#notas-técnicas-e-incidentes-durante-el-proceso)
-4. [Estado final](#estado-final)
+3. [Parte 3 — Buenas prácticas y seguridad (Clase 9)](#parte-3--buenas-prácticas-y-seguridad-clase-9)
+4. [Notas técnicas e incidentes durante el proceso](#notas-técnicas-e-incidentes-durante-el-proceso)
+5. [Estado final](#estado-final)
 
 ---
 
