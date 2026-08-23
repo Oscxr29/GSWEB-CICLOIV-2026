@@ -1,0 +1,9 @@
+{
+  "message": "Producto agregado exitosamente",
+  "producto": {
+    "id": 1,
+    "nombre": "Coca-Cola Zero 354 mL",
+    "precio": 0.75,
+    "stock": 100
+  }
+}

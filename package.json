@@ -21,5 +21,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oscxr29/GSWEB-CICLOIV-2026.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Oscxr29/GSWEB-CICLOIV-2026/issues"
+  },
+  "homepage": "https://github.com/Oscxr29/GSWEB-CICLOIV-2026#readme",
   "description": ""
 }

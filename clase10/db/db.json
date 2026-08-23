@@ -1,0 +1,136 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 2,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 3,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 4,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 5,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 6,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 7,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 8,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 9,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 10,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 11,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 12,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 13,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 14,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 15,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 16,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 17,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 18,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 19,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 20,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 21,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    },
+    {
+      "id": 22,
+      "nombre": "Coca-Cola Zero 354 mL",
+      "precio": 0.75,
+      "stock": 100
+    }
+  ]
+}
